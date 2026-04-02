@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.card-hover {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.card-hover:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+.btn-pop {
+  transition: all 0.25s ease;
+}
+
+.btn-pop:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(124, 58, 237, 0.25);
+}
